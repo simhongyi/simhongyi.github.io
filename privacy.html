@@ -29,6 +29,9 @@
 <h2>How the data is used</h2>
 <p>From each email it reads, the app extracts the transaction amount, merchant, date and time, and payment source, and uses them to show a list of expenses, category totals and budgets. The full email content is not kept. For emails waiting for review, only the sender, subject, date, amount and a short excerpt around the amount are kept on the phone.</p>
 
+<h2>Exchange rates</h2>
+<p>When an email shows an amount in a foreign currency, the app looks up that day's rate from a free public currency-rate service (currency-api, served via jsDelivr). Only the currency code and the date are sent. No email content or personal data is sent.</p>
+
 <h2>Where the data is stored</h2>
 <p>Extracted transaction details are stored only on the user's own phone, in the app's private storage. The app has no server. No data is uploaded to, stored on, or processed by any server or third-party service controlled by the developer.</p>
 
