@@ -15,15 +15,19 @@
 </head>
 <body>
 <h1>Privacy policy</h1>
-<p class="muted">Expense Tracker · Last updated 28 November 2026</p>
+<p class="muted">Expense Tracker · Last updated 29 November 2026</p>
 
 <p>Expense Tracker is a personal Android app used only by its developer, Sim Hong Yi. This policy explains what the app does with Google user data.</p>
 
 <h2>What data the app accesses</h2>
-<p>With the user's consent, the app uses the Gmail API with the read-only scope (<code>gmail.readonly</code>). It only looks at emails from a fixed list of senders that send transaction alerts and receipts, such as banks, payment wallets, ride-hailing, food delivery and online shopping services.</p>
+<p>With the user's consent, the app uses the Gmail API with the read-only scope (<code>gmail.readonly</code>). It reads two kinds of email:</p>
+<ul>
+<li>Emails from a fixed list of senders that send transaction alerts and receipts, such as banks, payment wallets, ride-hailing, food delivery and online shopping services.</li>
+<li>Other emails whose subject line suggests a receipt, order or payment (Gmail's Promotions and Social tabs are excluded). The app looks for an amount paid in each one. If it finds one, it shows the email's sender, subject, date, amount and a short excerpt to the user for review. Nothing from these emails becomes a transaction unless the user adds it. The user can choose to always add, or always ignore, a sender.</li>
+</ul>
 
 <h2>How the data is used</h2>
-<p>From each of those emails, the app extracts the transaction amount, merchant, date and time, and payment source, and uses them to show a list of expenses, category totals and budgets. The full email content is not kept after these details are extracted.</p>
+<p>From each email it reads, the app extracts the transaction amount, merchant, date and time, and payment source, and uses them to show a list of expenses, category totals and budgets. The full email content is not kept. For emails waiting for review, only the sender, subject, date, amount and a short excerpt around the amount are kept on the phone.</p>
 
 <h2>Where the data is stored</h2>
 <p>Extracted transaction details are stored only on the user's own phone, in the app's private storage. The app has no server. No data is uploaded to, stored on, or processed by any server or third-party service controlled by the developer.</p>
